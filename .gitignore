@@ -2,3 +2,9 @@
 *.tfstate
 *.tfstate.backup
 .env
+node_modules/
+dist/
+backend/deployment/
+backend/backend.zip
+tfplan
+.venv/
